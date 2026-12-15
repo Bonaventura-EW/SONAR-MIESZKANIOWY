@@ -86,7 +86,12 @@ SCANS_PER_DAY = 3
 # 10,9 / 11,8 h (12 i 23.09 — pierwszy skan dopiero przed południem, ale 5
 # przebiegów). 10 h robiłoby z nich nowe dziury, stąd 12 h. Realna awaria
 # (18.08: tylko 05:30 i 09:56) daje 14 h+ i dalej jest luką.
-MAX_SCAN_GAP_HOURS = 12
+# FIX 2026-12-15: 12 → 13 h. Opóźnienia crona GitHuba robiły dziury z dni
+# przekraczających próg o 20–40 min: 16.11 (12,3 h), 07.12 (12,5 h), 06.12
+# (12,7 h). Ich surowy odpływ (22 / 33 / 25) leży w normie sąsiadów, więc
+# doba była realnie obserwowana. Przerwy 13–21 h (25.11, 01–03.12, 08–12.12)
+# zostają luką — tam surowe liczby się rozjeżdżają (10.12: 3 przy 20,8 h).
+MAX_SCAN_GAP_HOURS = 13
 
 # Ile ostatnich ZMIERZONYCH dni wchodzi do średniej „X/dzień" pod wykresami
 # przepływu. Średnia po całej historii mieszała trzy różne reżimy dezaktywacji

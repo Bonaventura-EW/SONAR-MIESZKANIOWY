@@ -10,6 +10,16 @@ Daty w formacie RRRR-MM-DD (strefa Europe/Warsaw).
 
 ## [Niewydane]
 
+### Zmienione (2026-12-15) — próg ciągłości skanów 12 → 13 h (mniej dziur na wykresach przepływu)
+Wykresy odpływu/napływu miały dziury także na dniach, które przekroczyły próg
+`MAX_SCAN_GAP_HOURS` o 20–40 min przez opóźniony cron GitHuba: 16.11 (12,3 h),
+07.12 (12,5 h), 06.12 (12,7 h). Ich surowy odpływ (22 / 33 / 25) mieści się
+w normie sąsiednich dni, więc doba była realnie obserwowana. Próg podniesiony
+do 13 h; dni z przerwą 13–21 h (25.11, 01–03.12, 08–12.12) dalej są luką, bo
+tam liczby są naprawdę zaburzone (10.12: surowo 3 przy przerwie 20,8 h).
+Nowe testy `test_cron_delay_just_over_12h_is_not_a_gap`,
+`test_gap_over_13h_is_still_a_gap`.
+
 ### Naprawione (2026-11-04) — dziura 28.10–01.11 w trybie „Rozbij" na wykresie Indeksu
 Tryb „Suma" rysował ostatnie dni normalnie, a „Rozbij — nowe / reaktywacje" miał
 dziurę od 28.10 do 01.11. Przyczyna: pasma maskowały doby wg ciągłości skanów

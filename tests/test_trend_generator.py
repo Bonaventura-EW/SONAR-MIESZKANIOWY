@@ -550,6 +550,19 @@ class TestScanGapCoverage:
         assert date(2026, 9, 13) not in self._incomplete(log)
         assert self.DAY not in self._incomplete(log)          # 10,9 h < 12 h
 
+    def test_cron_delay_just_over_12h_is_not_a_gap(self):
+        """FIX 2026-12-15: realny 06.12 — 02:00 → 14:39 (12,7 h) to opóźniony
+        cron, nie awaria; doba była obserwowana."""
+        log = _scan_log('09-12 12:00', '09-13 17:26', '09-14 02:00',
+                        '09-14 14:39', '09-14 17:26', '09-15 02:15', '09-16 08:00')
+        assert self.DAY not in self._incomplete(log)
+
+    def test_gap_over_13h_is_still_a_gap(self):
+        # realny 08.12: 21:50 → 15:38 (15,6 h)
+        log = _scan_log('09-12 12:00', '09-13 21:50', '09-14 15:38',
+                        '09-14 20:35', '09-15 13:54', '09-16 08:00')
+        assert self.DAY in self._incomplete(log)
+
     def test_day_without_a_scan_after_it_is_in_progress(self):
         log = _scan_log('09-13 07:00', '09-13 14:00', '09-13 21:00',
                         '09-14 07:00', '09-14 14:00', '09-14 21:00')
