@@ -1,15 +1,100 @@
 {
-  "generated_at": "2026-12-28T21:52:10.010263+01:00",
+  "generated_at": "2026-12-29T03:30:07.884893+01:00",
   "statistics": {
     "total_scans": 100,
     "successful": 99,
     "warnings": 1,
     "failed": 1,
     "success_rate": 99.0,
-    "avg_duration": 96.33,
-    "avg_offers_found": 534.3
+    "avg_duration": 96.4,
+    "avg_offers_found": 533.1
   },
   "recent_scans": [
+    {
+      "timestamp": "2026-12-29T03:30:07.884893+01:00",
+      "status": "completed",
+      "phases": {
+        "scraping": {
+          "duration": 50.46,
+          "details": {
+            "offers_found": 466,
+            "max_pages": 50
+          }
+        },
+        "processing": {
+          "duration": 8.15,
+          "details": {
+            "processed": 433,
+            "no_address_kept": 34,
+            "skipped_no_address": 0,
+            "skipped_no_price": 0,
+            "skipped_no_coords": 0,
+            "skipped_duplicate": 33,
+            "skipped_removed": 0,
+            "skipped_error": 0
+          }
+        },
+        "geocoding": {
+          "duration": 8.11,
+          "details": {
+            "geocoded_addresses": 433
+          }
+        }
+      },
+      "stats": {
+        "raw_offers": 466,
+        "processed": 433,
+        "new": 0,
+        "updated": 433,
+        "reactivated": 1,
+        "total_in_db": 6104,
+        "active": 462,
+        "inactive": 5642,
+        "skipped_no_address": 0,
+        "skipped_no_price": 0,
+        "skipped_no_coords": 0,
+        "skipped_duplicate": 33,
+        "skipped_removed": 0,
+        "skipped_error": 0,
+        "disappeared": 10,
+        "verification": {
+          "checked": 19,
+          "confirmed_inactive": 10,
+          "stale_inactive": 8,
+          "still_alive": 17,
+          "errors": 0,
+          "circuit_broken": false,
+          "candidates": 27
+        },
+        "map_quality": {
+          "active": 462,
+          "on_map": 402,
+          "off_map": 60,
+          "counts": {
+            "no_address": 35,
+            "not_a_street": 14,
+            "area_only": 5,
+            "no_coords": 6
+          },
+          "precision": {
+            "exact": 158,
+            "street": 244,
+            "none": 60
+          }
+        }
+      },
+      "errors": [],
+      "end_timestamp": "2026-12-29T03:31:40.828005+01:00",
+      "total_duration": 92.94,
+      "performance": {
+        "offers_per_second": 5.01,
+        "pages_scanned": 50,
+        "geocoding_duration": 8.11,
+        "geocoding_per_address": 0.02,
+        "scraping_per_page": 1.01,
+        "processing_success_rate": 92.9
+      }
+    },
     {
       "timestamp": "2026-12-28T21:52:10.010263+01:00",
       "status": "completed",
@@ -7064,103 +7149,10 @@
         "scraping_per_page": 1.1,
         "processing_success_rate": 89.8
       }
-    },
-    {
-      "timestamp": "2026-12-09T13:54:04.569847+01:00",
-      "status": "completed",
-      "phases": {
-        "scraping": {
-          "duration": 46.36,
-          "details": {
-            "offers_found": 600,
-            "max_pages": 50
-          }
-        },
-        "processing": {
-          "duration": 57.24,
-          "details": {
-            "processed": 538,
-            "no_address_kept": 48,
-            "skipped_no_address": 0,
-            "skipped_no_price": 0,
-            "skipped_no_coords": 0,
-            "skipped_duplicate": 62,
-            "skipped_removed": 0,
-            "skipped_error": 0
-          }
-        },
-        "geocoding": {
-          "duration": 57.15,
-          "details": {
-            "geocoded_addresses": 538
-          }
-        }
-      },
-      "stats": {
-        "raw_offers": 600,
-        "processed": 538,
-        "new": 6,
-        "updated": 532,
-        "reactivated": 3,
-        "total_in_db": 5918,
-        "active": 596,
-        "inactive": 5322,
-        "skipped_no_address": 0,
-        "skipped_no_price": 0,
-        "skipped_no_coords": 0,
-        "skipped_duplicate": 62,
-        "skipped_removed": 0,
-        "skipped_error": 0,
-        "disappeared": 13,
-        "verification": {
-          "checked": 39,
-          "confirmed_inactive": 13,
-          "stale_inactive": 4,
-          "still_alive": 30,
-          "errors": 0,
-          "circuit_broken": false,
-          "candidates": 43
-        },
-        "map_quality": {
-          "active": 596,
-          "on_map": 519,
-          "off_map": 77,
-          "counts": {
-            "no_address": 46,
-            "not_a_street": 20,
-            "area_only": 5,
-            "no_coords": 6
-          },
-          "precision": {
-            "exact": 181,
-            "street": 338,
-            "none": 77
-          }
-        }
-      },
-      "errors": [],
-      "end_timestamp": "2026-12-09T13:56:47.304702+01:00",
-      "total_duration": 162.73,
-      "performance": {
-        "offers_per_second": 3.69,
-        "pages_scanned": 50,
-        "geocoding_duration": 57.15,
-        "geocoding_per_address": 0.11,
-        "scraping_per_page": 0.93,
-        "processing_success_rate": 89.7
-      }
     }
   ],
   "charts": {
     "duration_over_time": [
-      {
-        "timestamp": "2026-12-03T10:09:04.721327+01:00",
-        "duration": 86.15,
-        "offers_per_second": 6.81,
-        "scraping_per_page": 0.88,
-        "geocoding_duration": 10.61,
-        "geocoding_per_address": 0.02
-      },
       {
         "timestamp": "2026-12-04T09:11:05.199862+01:00",
         "duration": 157.39,
@@ -7952,17 +7944,17 @@
         "scraping_per_page": 1.03,
         "geocoding_duration": 9.05,
         "geocoding_per_address": 0.02
+      },
+      {
+        "timestamp": "2026-12-29T03:30:07.884893+01:00",
+        "duration": 92.94,
+        "offers_per_second": 5.01,
+        "scraping_per_page": 1.01,
+        "geocoding_duration": 8.11,
+        "geocoding_per_address": 0.02
       }
     ],
     "offers_over_time": [
-      {
-        "timestamp": "2026-12-03T10:09:04.721327+01:00",
-        "raw_offers": 587,
-        "processed": 532,
-        "new": 20,
-        "disappeared": 16,
-        "confirmed_inactive": 16
-      },
       {
         "timestamp": "2026-12-04T09:11:05.199862+01:00",
         "raw_offers": 598,
@@ -8754,15 +8746,17 @@
         "new": 3,
         "disappeared": 5,
         "confirmed_inactive": 5
+      },
+      {
+        "timestamp": "2026-12-29T03:30:07.884893+01:00",
+        "raw_offers": 466,
+        "processed": 433,
+        "new": 0,
+        "disappeared": 10,
+        "confirmed_inactive": 10
       }
     ],
     "success_rate": [
-      {
-        "timestamp": "2026-12-03T10:09:04.721327+01:00",
-        "success": 100,
-        "status": "completed",
-        "hasErrors": false
-      },
       {
         "timestamp": "2026-12-04T09:11:05.199862+01:00",
         "success": 100,
@@ -9356,20 +9350,15 @@
         "success": 100,
         "status": "completed",
         "hasErrors": false
+      },
+      {
+        "timestamp": "2026-12-29T03:30:07.884893+01:00",
+        "success": 100,
+        "status": "completed",
+        "hasErrors": false
       }
     ],
     "map_quality": [
-      {
-        "timestamp": "2026-12-03T10:09:04.721327+01:00",
-        "active": 605,
-        "on_map": 525,
-        "off_map": 80,
-        "exact": 185,
-        "street": 340,
-        "none": 80,
-        "exact_pct": 30.6,
-        "off_map_pct": 13.2
-      },
       {
         "timestamp": "2026-12-04T09:11:05.199862+01:00",
         "active": 599,
@@ -10457,6 +10446,17 @@
         "street": 250,
         "none": 61,
         "exact_pct": 34.0,
+        "off_map_pct": 13.0
+      },
+      {
+        "timestamp": "2026-12-29T03:30:07.884893+01:00",
+        "active": 462,
+        "on_map": 402,
+        "off_map": 60,
+        "exact": 158,
+        "street": 244,
+        "none": 60,
+        "exact_pct": 34.2,
         "off_map_pct": 13.0
       }
     ]
