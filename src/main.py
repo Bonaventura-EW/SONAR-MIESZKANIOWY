@@ -43,6 +43,13 @@ import index_history
 import paths
 
 
+class DatabaseCorruptedError(RuntimeError):
+    """`data/offers.json` istnieje, ale nie da się go odczytać (uszkodzony JSON).
+
+    Rzucane przez `_load_database` — patrz CLAUDE.md pkt 10, FIX 2026-06-12.
+    """
+
+
 class SonarMieszkaniowy:
     # Ochrona przed masową dezaktywacją: scrape musi zwrócić co najmniej
     # 60% wcześniejszej liczby aktywnych ofert, inaczej nie dezaktywujemy.
@@ -207,7 +214,7 @@ class SonarMieszkaniowy:
                 with open(self.data_file, 'r', encoding='utf-8') as f:
                     return json.load(f)
             except json.JSONDecodeError as e:
-                raise RuntimeError(
+                raise DatabaseCorruptedError(
                     f"Uszkodzony plik bazy danych {self.data_file}: {e}. "
                     f"Przerywam skan żeby nie nadpisać historii pustą bazą — "
                     f"przywróć plik z gita (git checkout -- data/offers.json)."
@@ -2100,6 +2107,33 @@ class SonarMieszkaniowy:
             time.sleep(wait_seconds)
 
 
+def _bootstrap_scan(data_file: str = paths.OFFERS_JSON,
+                     log_file: str = paths.SCAN_HISTORY_JSON) -> "SonarMieszkaniowy":
+    """Buduje agenta; przy uszkodzonej bazie loguje zdiagnozowany failed scan.
+
+    FIX 2026-12-30 (propagacja #75): `_load_database` rzucana z konstruktora
+    leciała poza jakimkolwiek try/except i PRZED `run_scan()` (czyli przed
+    `scan_logger.start_scan()`) — proces padał w całości, a `scan_history.json`
+    nie dostawał żadnego wpisu. `scanner.yml` łapie to tylko na poziomie shella
+    (`|| echo "::warning::..."`), więc monitoring/API widziały wyłącznie rosnącą
+    "staleness" ostatniego skanu, bez diagnozy przyczyny. Logujemy więc tu
+    osobny, zdiagnozowany failed scan — `api_generator` zamienia status != 'completed'
+    na uiStatus=failed i systemStatus=down (patrz `_format_scan_for_api`,
+    `_determine_system_status`) z czytelnym `failureReason`/`notification`
+    zbudowanym z treści błędu. Scan WCIĄŻ się przerywa (`raise` niżej) — nie
+    nadpisujemy bazy pustą (CLAUDE.md pkt 10). Wydzielone z `__main__`, żeby
+    dało się to przetestować bez subprocess.
+    """
+    try:
+        return SonarMieszkaniowy(data_file=data_file)
+    except DatabaseCorruptedError as e:
+        failure_logger = ScanLogger(log_file=log_file)
+        failure_logger.start_scan()
+        failure_logger.log_error(f"DB_CORRUPTED: {e}")
+        failure_logger.end_scan('failed', total_duration=0)
+        raise
+
+
 if __name__ == "__main__":
-    agent = SonarMieszkaniowy(data_file=paths.OFFERS_JSON)
+    agent = _bootstrap_scan()
     agent.run_scan_with_retry()

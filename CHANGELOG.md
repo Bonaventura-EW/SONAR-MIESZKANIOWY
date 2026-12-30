@@ -10,6 +10,36 @@ Daty w formacie RRRR-MM-DD (strefa Europe/Warsaw).
 
 ## [Niewydane]
 
+### Naprawione (2026-12-30) — uszkodzona baza crashowała skan po cichu, bez śladu w monitoringu (propagacja #75)
+Mamy już ochronę: `_load_database` (`src/main.py`) rzuca wyjątkiem przy
+nieczytelnym `data/offers.json`, żeby nie nadpisać historii pustą bazą (FIX
+2026-06-12). Problem był gdzie indziej — ten wyjątek leciał z konstruktora
+wołanego w `if __name__ == "__main__"` **poza jakimkolwiek try/except** i
+**przed** `scan_logger.start_scan()` (wołanym dopiero w `run_scan()`). Proces
+Pythona padał w całości; `scanner.yml` łapał to tylko na poziomie shella
+(`|| echo "::warning::..."`), więc do `scan_history.json` nie trafiał żaden
+wpis — dashboard i aplikacja widziały to wyłącznie jako rosnącą „staleness"
+ostatniego skanu, bez żadnej diagnozy przyczyny. Propagacja z
+`Bonaventura-EW/SONAR-POKOJOWY` (manifest
+`2026-12-25-db-corruption-guard-and-title-suffix`) — adaptacja tylko części
+„surfacuj crash jako zdiagnozowany failed scan"; druga część manifestu
+(dopisek miasta w `og:title` psujący wykrywanie zmiany tytułu) nie dotyczy
+nas — nasz `main.py` nie prowadzi historii zmian tytułu.
+
+- `_load_database` rzuca teraz dedykowanym `DatabaseCorruptedError`
+  (podklasa `RuntimeError`, więc istniejące `except`/testy na `RuntimeError`
+  nadal łapią) zamiast gołego `RuntimeError`.
+- Logika `__main__` wydzielona do `_bootstrap_scan()`: przy złapanym
+  `DatabaseCorruptedError` loguje osobny, zdiagnozowany wpis `failed` do
+  `scan_history.json` (`DB_CORRUPTED: <treść błędu>`) i dopiero potem oddaje
+  wyjątek dalej — skan nadal się przerywa, baza nadal nie zostaje nadpisana.
+  `api_generator` już wcześniej zamieniał `status != 'completed'` na
+  `uiStatus=failed`/`systemStatus=down` z czytelnym `failureReason` —
+  zmiana tylko dostarcza mu wpis do przeczytania, bez zmian w
+  `api_generator.py`.
+- Nowy test `test_corrupted_database_logs_failed_scan`
+  (`tests/test_atomic_json.py`).
+
 ### Zmienione (2026-12-15) — próg ciągłości skanów 12 → 13 h (mniej dziur na wykresach przepływu)
 Wykresy odpływu/napływu miały dziury także na dniach, które przekroczyły próg
 `MAX_SCAN_GAP_HOURS` o 20–40 min przez opóźniony cron GitHuba: 16.11 (12,3 h),
