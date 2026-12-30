@@ -55,3 +55,24 @@ class TestCorruptedDatabaseAborts:
             removed_file=str(tmp_path / "removed.json"),
         )
         assert agent.database == {"last_scan": None, "next_scan": None, "offers": []}
+
+
+class TestBootstrapScanLogsFailure:
+    """FIX 2026-12-30 (propagacja #75): crash na uszkodzonej bazie ma zostawić
+    diagnozowany wpis w scan_history.json, nie zniknąć bez śladu."""
+
+    def test_corrupted_database_logs_failed_scan(self, tmp_path):
+        from main import _bootstrap_scan
+
+        corrupted = tmp_path / "offers.json"
+        corrupted.write_text('{"offers": [{"id": "x"', encoding="utf-8")  # ucięty JSON
+        history_file = tmp_path / "scan_history.json"
+
+        with pytest.raises(RuntimeError, match="Uszkodzony plik bazy"):
+            _bootstrap_scan(data_file=str(corrupted), log_file=str(history_file))
+
+        history = json.loads(history_file.read_text(encoding="utf-8"))
+        assert len(history) == 1
+        scan = history[0]
+        assert scan["status"] == "failed"
+        assert any("DB_CORRUPTED" in e["message"] for e in scan["errors"])
