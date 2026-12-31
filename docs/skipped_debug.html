@@ -184,13 +184,13 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     
         <div class="stat-card no_address">
           <div class="label">Bez adresu (na stronie, bez pinezki)</div>
-          <div class="value">35</div>
+          <div class="value">36</div>
           <div class="sub">parser nie znalazł ulicy — oferta trafia do warstwy „bez lokacji”</div>
         </div>
         
         <div class="stat-card not_a_street">
           <div class="label">Etykieta nie jest ulicą</div>
-          <div class="value">15</div>
+          <div class="value">16</div>
           <div class="sub">parser coś odczytał, ale to nie nazwa ulicy</div>
         </div>
         
@@ -208,7 +208,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
         <div class="stat-card duplicate">
           <div class="label">Duplikaty</div>
-          <div class="value">41</div>
+          <div class="value">44</div>
           <div class="sub">to samo mieszkanie 2× w wynikach</div>
         </div>
         
@@ -222,9 +222,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
 
   
   <p class="reconciliation ok">
-    ✅ <strong>469</strong> ofert aktywnych =
-    <strong>407</strong> na mapie +
-    <strong>62</strong> bez pinezki (bez adresu 35 + nie ulica 15 + obszar 5 + brak współrzędnych 7)
+    ✅ <strong>460</strong> ofert aktywnych =
+    <strong>396</strong> na mapie +
+    <strong>64</strong> bez pinezki (bez adresu 36 + nie ulica 16 + obszar 5 + brak współrzędnych 7)
     
   </p>
 
@@ -237,14 +237,278 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
   <div class="filter-bar">
     <label for="category-filter">Kategoria:</label>
     <select id="category-filter">
-      <option value="all">Wszystkie (93 próbek)</option><option value="no_address">Bez adresu (na stronie, bez pinezki) (25)</option><option value="not_a_street">Etykieta nie jest ulicą (15)</option><option value="area_only">Obszar zamiast punktu (5)</option><option value="no_coords">Brak współrzędnych (7)</option><option value="duplicate">Duplikaty (41)</option><option value="no_price">Brak ceny (0)</option>
+      <option value="all">Wszystkie (97 próbek)</option><option value="no_address">Bez adresu (na stronie, bez pinezki) (25)</option><option value="not_a_street">Etykieta nie jest ulicą (16)</option><option value="area_only">Obszar zamiast punktu (5)</option><option value="no_coords">Brak współrzędnych (7)</option><option value="duplicate">Duplikaty (44)</option><option value="no_price">Brak ceny (0)</option>
     </select>
     <label for="search-input">Szukaj:</label>
     <input type="text" id="search-input" placeholder="filtruj po tytule/opisie/URL...">
-    <span class="timestamp">Aktualizacja: 2026-12-30 21:52</span>
+    <span class="timestamp">Aktualizacja: 2026-12-31 01:30</span>
   </div>
 
   <div class="offer-list" id="offer-list">
+    
+    <div class="offer" data-category="duplicate" data-search="mieszkanie 2 pokoje , balkon , 1 piętro . ul przyjaźni . najem okazjonalny na rok ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Mieszkanie 2 pokoje , balkon , 1 piętro . Ul Przyjaźni . Najem okazjonalny na rok</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Przyjaźni"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Mieszkanie 2 pokoje , balkon , 1 piętro . Ul Przyjaźni . Najem okazjonalny na rok</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokoje-balkon-1-pietro-ul-przyjazni-najem-okazjonalny-na-rok-CID3-ID1dRsQT.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokoje-balkon-1-pietro-ul-przyjazni-najem-okazjonalny-na-rok-CID3-ID1dRsQT.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Przyjaźni · cena: 2600 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: mieszkanie-2-pokoje-balkon-1-pietro-ul-przyjazni-najem-okazjonalny-na-rok-CID3-ID1dRsQT</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokoje-balkon-1-pietro-ul-przyjazni-najem-okazjonalny-na-rok-CID3-ID1dRsQT.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokoje-balkon-1-pietro-ul-przyjazni-najem-okazjonalny-na-rok-CID3-ID1dRsQT.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Przyjaźni · cena: 2600 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie 44 m² | 2 pokoje | balkon | lublin, lsm ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie 44 m² | 2 pokoje | Balkon | Lublin, LSM</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Leszka Czarnego 7"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie 44 m² | 2 pokoje | Balkon | Lublin, LSM</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Leszka Czarnego 7 · cena: 2000 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Leszka Czarnego 7 · cena: 2000 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie 3 pok., 56 m, filaretów, lublin ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie 3 pok., 56 m, Filaretów, Lublin</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Filaretów 27"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie 3 pok., 56 m, Filaretów, Lublin</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Filaretów 27 · cena: 2500 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Filaretów 27 · cena: 2500 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę kawalerkę przy ul. sowińskiego ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę kawalerkę przy ul. Sowińskiego</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Sowińskiego 3"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę kawalerkę przy ul. Sowińskiego</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Sowińskiego 3 · cena: 2200 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Sowińskiego 3 · cena: 2200 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie 2- pokojowe lublin 44 m2, słomkowskiego – od 1 lutego 2027 ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie 2- pokojowe Lublin 44 m2, Słomkowskiego – od 1 lutego 2027</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Słomkowskiego"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie 2- pokojowe Lublin 44 m2, Słomkowskiego – od 1 lutego 2027</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-2-pokojowe-lublin-44-m2-slomkowskiego-od-1-lutego-2027-CID3-ID1dTsH8.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-2-pokojowe-lublin-44-m2-slomkowskiego-od-1-lutego-2027-CID3-ID1dTsH8.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Słomkowskiego · cena: 3000 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-2-pokojowe-lublin-44-m2-slomkowskiego-od-1-lutego-2027-CID3-ID1dTsH8</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-2-pokojowe-lublin-44-m2-slomkowskiego-od-1-lutego-2027-CID3-ID1dTsH8.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-2-pokojowe-lublin-44-m2-slomkowskiego-od-1-lutego-2027-CID3-ID1dTsH8.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Słomkowskiego · cena: 3000 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="mieszkanie 2-pokojowe ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Mieszkanie 2-pokojowe</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Niepodległości"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Mieszkanie 2-pokojowe</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Niepodległości · cena: 2000 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: mieszkanie-2-pokojowe-CID3-ID1d7ewC</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Niepodległości · cena: 2000 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="do wynajęcia mieszkanie 40mkw 2 pokojowe obok uniwersytetu medycznego ul. hirszfelda 5 ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Do wynajęcia mieszkanie 40mkw 2 pokojowe obok Uniwersytetu Medycznego ul. Hirszfelda 5</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Hirszfelda 5"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Do wynajęcia mieszkanie 40mkw 2 pokojowe obok Uniwersytetu Medycznego ul. Hirszfelda 5</strong>
+              <a href="https://www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Hirszfelda 5 · cena: 2200 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy</strong>
+              <a href="https://www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Hirszfelda 5 · cena: 2200 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie 3 pok., 56 m, filaretów, lublin ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie 3 pok., 56 m, Filaretów, Lublin</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Filaretów 27"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie 3 pok., 56 m, Filaretów, Lublin</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Filaretów 27 · cena: 2500 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Filaretów 27 · cena: 2500 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
     
     <div class="offer" data-category="duplicate" data-search="wynajem mieszkania ">
       <div class="offer-header">
@@ -312,14 +576,14 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie 3 pok., 56 m, filaretów, lublin ">
+    <div class="offer" data-category="duplicate" data-search="nowoczesne mieszkanie na wynajem lublin! - kwarcowa ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Wynajmę mieszkanie 3 pok., 56 m, Filaretów, Lublin</div>
+        <div class="offer-title">Nowoczesne mieszkanie na wynajem Lublin! - Kwarcowa</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Filaretów 27"</span></div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Kwarcowej"</span></div>
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -329,214 +593,16 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Wynajmę mieszkanie 3 pok., 56 m, Filaretów, Lublin</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Filaretów 27 · cena: 2500 zł</div>
+              <strong>Nowoczesne mieszkanie na wynajem Lublin! - Kwarcowa</strong>
+              <a href="https://www.olx.pl/d/oferta/nowoczesne-mieszkanie-na-wynajem-lublin-kwarcowa-CID3-ID1dCdqE.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowoczesne-mieszkanie-na-wynajem-lublin-kwarcowa-CID3-ID1dCdqE.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Kwarcowej · cena: 2700 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-3-pok-56-m-filaretow-lublin-CID3-ID1cpfpl.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Filaretów 27 · cena: 2500 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="czuby, hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników. ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Czuby, Hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników.</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Hetmańskiej"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Czuby, Hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników.</strong>
-              <a href="https://www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Hetmańskiej · cena: 2800 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz</strong>
-              <a href="https://www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Hetmańskiej · cena: 2800 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="2 pokoje | 53 m² | ścisłe centrum lublina | balkon | niecała ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">2 pokoje | 53 m² | Ścisłe centrum Lublina | Balkon | Niecała</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Niecała 2"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>2 pokoje | 53 m² | Ścisłe centrum Lublina | Balkon | Niecała</strong>
-              <a href="https://www.olx.pl/d/oferta/2-pokoje-53-m-scisle-centrum-lublina-balkon-niecala-CID3-ID1dQ6O5.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/2-pokoje-53-m-scisle-centrum-lublina-balkon-niecala-CID3-ID1dQ6O5.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Niecała 2 · cena: 2800 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: 2-pokoje-53-m-scisle-centrum-lublina-balkon-niecala-CID3-ID1dQ6O5</strong>
-              <a href="https://www.olx.pl/d/oferta/2-pokoje-53-m-scisle-centrum-lublina-balkon-niecala-CID3-ID1dQ6O5.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/2-pokoje-53-m-scisle-centrum-lublina-balkon-niecala-CID3-ID1dQ6O5.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Niecała 2 · cena: 2800 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="czuby, hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników. ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Czuby, Hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników.</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Hetmańskiej"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Czuby, Hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników.</strong>
-              <a href="https://www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Hetmańskiej · cena: 2800 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz</strong>
-              <a href="https://www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Hetmańskiej · cena: 2800 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="mieszkanie 2-pokojowe ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Mieszkanie 2-pokojowe</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Niepodległości"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Mieszkanie 2-pokojowe</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Niepodległości · cena: 2000 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: mieszkanie-2-pokojowe-CID3-ID1d7ewC</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokojowe-CID3-ID1d7ewC.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Niepodległości · cena: 2000 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="wynajem mieszkania,  lublin, wapowskiego 1 ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Wynajem mieszkania,  Lublin, Wapowskiego 1</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Wapowskiego 1"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Wynajem mieszkania,  Lublin, Wapowskiego 1</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajem-mieszkania-lublin-wapowskiego-1-CID3-ID1dzMce.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajem-mieszkania-lublin-wapowskiego-1-CID3-ID1dzMce.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Wapowskiego 1 · cena: 2400 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wynajem-mieszkania-lublin-wapowskiego-1-CID3-ID1dzMce</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajem-mieszkania-lublin-wapowskiego-1-CID3-ID1dzMce.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajem-mieszkania-lublin-wapowskiego-1-CID3-ID1dzMce.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Wapowskiego 1 · cena: 2400 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="wyremontowane mieszkanie w centrum lublina ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Wyremontowane mieszkanie w centrum Lublina</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Starego"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Wyremontowane mieszkanie w centrum Lublina</strong>
-              <a href="https://www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Starego · cena: 2700 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd</strong>
-              <a href="https://www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Starego · cena: 2700 zł</div>
+              <strong>ID: nowoczesne-mieszkanie-na-wynajem-lublin-kwarcowa-CID3-ID1dCdqE</strong>
+              <a href="https://www.olx.pl/d/oferta/nowoczesne-mieszkanie-na-wynajem-lublin-kwarcowa-CID3-ID1dCdqE.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowoczesne-mieszkanie-na-wynajem-lublin-kwarcowa-CID3-ID1dCdqE.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Kwarcowej · cena: 2700 zł</div>
             </div>
           </div>
         </div>
@@ -576,14 +642,14 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="do wynajęcia od zaraz. lsm, 2 pokoje ">
+    <div class="offer" data-category="duplicate" data-search="czuby, hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników. ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Do wynajęcia od zaraz. LSM, 2 pokoje</div>
+        <div class="offer-title">Czuby, Hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników.</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Jana Sawy 11"</span></div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Hetmańskiej"</span></div>
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -593,30 +659,30 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Do wynajęcia od zaraz. LSM, 2 pokoje</strong>
-              <a href="https://www.olx.pl/d/oferta/do-wynajecia-od-zaraz-lsm-2-pokoje-CID3-ID1bxZ2y.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/do-wynajecia-od-zaraz-lsm-2-pokoje-CID3-ID1bxZ2y.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Jana Sawy 11 · cena: 2300 zł</div>
+              <strong>Czuby, Hetmańska - nowe budownictwo, 2 pokoje, 42m, balkon, winda, bez pośredników.</strong>
+              <a href="https://www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Hetmańskiej · cena: 2800 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: do-wynajecia-od-zaraz-lsm-2-pokoje-CID3-ID1bxZ2y</strong>
-              <a href="https://www.olx.pl/d/oferta/do-wynajecia-od-zaraz-lsm-2-pokoje-CID3-ID1bxZ2y.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/do-wynajecia-od-zaraz-lsm-2-pokoje-CID3-ID1bxZ2y.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Jana Sawy 11 · cena: 2300 zł</div>
+              <strong>ID: czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz</strong>
+              <a href="https://www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/czuby-hetmanska-nowe-budownictwo-2-pokoje-42m-balkon-winda-bez-posrednikow-CID3-ID16lVrz.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Hetmańskiej · cena: 2800 zł</div>
             </div>
           </div>
         </div>
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="wynajmę kawalerkę przy ul. sowińskiego ">
+    <div class="offer" data-category="duplicate" data-search="nowe, 3-pokojowe mieszkanie 56 m² | balkon | garaż | blisko zalewu zemborzyckiego ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Wynajmę kawalerkę przy ul. Sowińskiego</div>
+        <div class="offer-title">Nowe, 3-pokojowe mieszkanie 56 m² | Balkon | Garaż | Blisko Zalewu Zemborzyckiego</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Sowińskiego 3"</span></div>
+      
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -626,82 +692,16 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Wynajmę kawalerkę przy ul. Sowińskiego</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Sowińskiego 3 · cena: 2200 zł</div>
+              <strong>Nowe, 3-pokojowe mieszkanie 56 m² | Balkon | Garaż | Blisko Zalewu Zemborzyckiego</strong>
+              <a href="https://www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed:  · cena: 3500 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-kawalerke-przy-ul-sowinskiego-CID3-ID1dPWk9.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Sowińskiego 3 · cena: 2200 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="mieszkanie bezczynszowe kawalerka pokój apartament stancja do wynajeci ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Mieszkanie bezczynszowe kawalerka pokój apartament stancja do wynajeci</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Narcyzy Żmichowskiej"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Mieszkanie bezczynszowe kawalerka pokój apartament stancja do wynajeci</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-bezczynszowe-kawalerka-pokoj-apartament-stancja-do-wynajeci-CID3-ID17Ap9J.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-bezczynszowe-kawalerka-pokoj-apartament-stancja-do-wynajeci-CID3-ID17Ap9J.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Narcyzy Żmichowskiej · cena: 1600 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: mieszkanie-bezczynszowe-kawalerka-pokoj-apartament-stancja-do-wynajeci-CID3-ID17Ap9J</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-bezczynszowe-kawalerka-pokoj-apartament-stancja-do-wynajeci-CID3-ID17Ap9J.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-bezczynszowe-kawalerka-pokoj-apartament-stancja-do-wynajeci-CID3-ID17Ap9J.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Narcyzy Żmichowskiej · cena: 1600 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie 44 m² | 2 pokoje | balkon | lublin, lsm ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Wynajmę mieszkanie 44 m² | 2 pokoje | Balkon | Lublin, LSM</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Leszka Czarnego 7"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Wynajmę mieszkanie 44 m² | 2 pokoje | Balkon | Lublin, LSM</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Leszka Czarnego 7 · cena: 2000 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-44-m-2-pokoje-balkon-lublin-lsm-CID3-ID1doAGu.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Leszka Czarnego 7 · cena: 2000 zł</div>
+              <strong>ID: nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI</strong>
+              <a href="https://www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres:  · cena: 3500 zł</div>
             </div>
           </div>
         </div>
@@ -741,14 +741,14 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="do wynajęcia mieszkanie 40mkw 2 pokojowe obok uniwersytetu medycznego ul. hirszfelda 5 ">
+    <div class="offer" data-category="duplicate" data-search="mieszkanie wynajem 45 m2 szafirowa lublin 2300 ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Do wynajęcia mieszkanie 40mkw 2 pokojowe obok Uniwersytetu Medycznego ul. Hirszfelda 5</div>
+        <div class="offer-title">Mieszkanie wynajem 45 m2 Szafirowa Lublin 2300</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Hirszfelda 5"</span></div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Jemiołuszki"</span></div>
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -758,30 +758,30 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Do wynajęcia mieszkanie 40mkw 2 pokojowe obok Uniwersytetu Medycznego ul. Hirszfelda 5</strong>
-              <a href="https://www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Hirszfelda 5 · cena: 2200 zł</div>
+              <strong>Mieszkanie wynajem 45 m2 Szafirowa Lublin 2300</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-wynajem-45-m2-szafirowa-lublin-2300-CID3-ID1aELEa.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-wynajem-45-m2-szafirowa-lublin-2300-CID3-ID1aELEa.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">parsed: Jemiołuszki · cena: 2300 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy</strong>
-              <a href="https://www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/do-wynajecia-mieszkanie-40mkw-2-pokojowe-obok-uniwersytetu-medycznego-ul-hirszfelda-5-CID3-ID1c5puy.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Hirszfelda 5 · cena: 2200 zł</div>
+              <strong>ID: mieszkanie-wynajem-45-m2-szafirowa-lublin-2300-CID3-ID1aELEa</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-wynajem-45-m2-szafirowa-lublin-2300-CID3-ID1aELEa.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-wynajem-45-m2-szafirowa-lublin-2300-CID3-ID1aELEa.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Jemiołuszki · cena: 2300 zł</div>
             </div>
           </div>
         </div>
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie na ul. bursztynowej, miejsce postojowe, trzy pokoje, pierwsze piętro, bardzo dobra lokalizacja. ">
+    <div class="offer" data-category="duplicate" data-search="mieszkanie studenckie,ostatni pokój,sławinek,room&amp;#x27;s for rent,we speak english. ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Wynajmę mieszkanie na ul. Bursztynowej, miejsce postojowe, trzy pokoje, pierwsze piętro, bardzo dobra lokalizacja.</div>
+        <div class="offer-title">Mieszkanie studenckie,ostatni pokój,Sławinek,Room&#x27;s for Rent,we speak english.</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Bursztynowej 19"</span></div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "There are 5"</span></div>
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -791,30 +791,30 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Wynajmę mieszkanie na ul. Bursztynowej, miejsce postojowe, trzy pokoje, pierwsze piętro, bardzo dobra lokalizacja.</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-na-ul-bursztynowej-miejsce-postojowe-trzy-pokoje-pierwsze-pietro-bardzo-dobra-lokalizacja-CID3-ID1dyIgH.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-na-ul-bursztynowej-miejsce-postojowe-trzy-pokoje-pierwsze-pietro-bardzo-dobra-lokalizacja-CID3-ID1dyIgH.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">parsed: Bursztynowej 19 · cena: 3300 zł</div>
+              <strong>Mieszkanie studenckie,ostatni pokój,Sławinek,Room&#x27;s for Rent,we speak english.</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-studenckie-ostatni-pokoj-slawinek-rooms-for-rent-we-speak-english-CID3-ID1c7YJI.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-studenckie-ostatni-pokoj-slawinek-rooms-for-rent-we-speak-english-CID3-ID1c7YJI.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: There are 5 · cena: 900 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wynajme-mieszkanie-na-ul-bursztynowej-miejsce-postojowe-trzy-pokoje-pierwsze-pietro-bardzo-dobra-lokalizacja-CID3-ID1dyIgH</strong>
-              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-na-ul-bursztynowej-miejsce-postojowe-trzy-pokoje-pierwsze-pietro-bardzo-dobra-lokalizacja-CID3-ID1dyIgH.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-na-ul-bursztynowej-miejsce-postojowe-trzy-pokoje-pierwsze-pietro-bardzo-dobra-lokalizacja-CID3-ID1dyIgH.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">adres: Bursztynowej 19 · cena: 3300 zł</div>
+              <strong>ID: mieszkanie-studenckie-ostatni-pokoj-slawinek-rooms-for-rent-we-speak-english-CID3-ID1c7YJI</strong>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-studenckie-ostatni-pokoj-slawinek-rooms-for-rent-we-speak-english-CID3-ID1c7YJI.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-studenckie-ostatni-pokoj-slawinek-rooms-for-rent-we-speak-english-CID3-ID1c7YJI.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: There are 5 · cena: 900 zł</div>
             </div>
           </div>
         </div>
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="wikana residence  wynajem nowoczesny apartament 2 pokoje klimatyzacja kraśnicka 2k ">
+    <div class="offer" data-category="duplicate" data-search="wyremontowane mieszkanie w centrum lublina ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">WIKANA RESIDENCE  wynajem nowoczesny apartament 2 pokoje klimatyzacja Kraśnicka 2K</div>
+        <div class="offer-title">Wyremontowane mieszkanie w centrum Lublina</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Kraśnicka 2K"</span></div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Starego"</span></div>
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -824,16 +824,16 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>WIKANA RESIDENCE  wynajem nowoczesny apartament 2 pokoje klimatyzacja Kraśnicka 2K</strong>
-              <a href="https://www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Kraśnicka 2K · cena: 3000 zł</div>
+              <strong>Wyremontowane mieszkanie w centrum Lublina</strong>
+              <a href="https://www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Starego · cena: 2700 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt</strong>
-              <a href="https://www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Kraśnicka 2K · cena: 3000 zł</div>
+              <strong>ID: wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd</strong>
+              <a href="https://www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wyremontowane-mieszkanie-w-centrum-lublina-CID3-ID1dRJvd.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Starego · cena: 2700 zł</div>
             </div>
           </div>
         </div>
@@ -865,7 +865,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
               <strong>ID: studio-w-domu-jednorodzinnym-CID3-ID1dJBqH</strong>
-              <a href="https://www.olx.pl/d/oferta/studio-w-domu-jednorodzinnym-CID3-ID1dJBqH.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/studio-w-domu-jednorodzinnym-CID3-ID1dJBqH.html?search_reason=search%7Cpromoted ↗</a>
+              <a href="https://www.olx.pl/d/oferta/studio-w-domu-jednorodzinnym-CID3-ID1dJBqH.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/studio-w-domu-jednorodzinnym-CID3-ID1dJBqH.html?search_reason=search%7Corganic ↗</a>
               <div class="meta">adres: Dolnej · cena: 1500 zł</div>
             </div>
           </div>
@@ -900,6 +900,39 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
               <strong>ID: samodzielne-bez-czynszu-100m2-salon-z-aneksem-kuch-3-sypialnie-2-lazienki-CID3-ID1aoRWH</strong>
               <a href="https://www.olx.pl/d/oferta/samodzielne-bez-czynszu-100m2-salon-z-aneksem-kuch-3-sypialnie-2-lazienki-CID3-ID1aoRWH.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/samodzielne-bez-czynszu-100m2-salon-z-aneksem-kuch-3-sypialnie-2-lazienki-CID3-ID1aoRWH.html?search_reason=search%7Cpromoted ↗</a>
               <div class="meta">adres: Wielka 34 · cena: 4800 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="nowe mieszkanie 2-pokojowe ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Nowe mieszkanie 2-pokojowe</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Królowej Jadwigi"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Nowe mieszkanie 2-pokojowe</strong>
+              <a href="https://www.olx.pl/d/oferta/nowe-mieszkanie-2-pokojowe-CID3-ID1dSU0g.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowe-mieszkanie-2-pokojowe-CID3-ID1dSU0g.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Królowej Jadwigi · cena: 3000 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: nowe-mieszkanie-2-pokojowe-CID3-ID1dSU0g</strong>
+              <a href="https://www.olx.pl/d/oferta/nowe-mieszkanie-2-pokojowe-CID3-ID1dSU0g.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowe-mieszkanie-2-pokojowe-CID3-ID1dSU0g.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Królowej Jadwigi · cena: 3000 zł</div>
             </div>
           </div>
         </div>
@@ -972,6 +1005,39 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
+    <div class="offer" data-category="duplicate" data-search="nowe, 3-pokojowe mieszkanie 56 m² | balkon | garaż | blisko zalewu zemborzyckiego ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Nowe, 3-pokojowe mieszkanie 56 m² | Balkon | Garaż | Blisko Zalewu Zemborzyckiego</div>
+        
+      </div>
+      
+      
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Nowe, 3-pokojowe mieszkanie 56 m² | Balkon | Garaż | Blisko Zalewu Zemborzyckiego</strong>
+              <a href="https://www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed:  · cena: 3500 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI</strong>
+              <a href="https://www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/nowe-3-pokojowe-mieszkanie-56-m-balkon-garaz-blisko-zalewu-zemborzyckiego-CID3-ID1drYyI.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres:  · cena: 3500 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
     <div class="offer" data-category="duplicate" data-search="przytulne, nowoczesne mieszkanie (rury / lsm) – bardzo ciepłe, ogrzewanie i zaliczka na wodę w czynszu! ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
@@ -1032,6 +1098,39 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
               <strong>ID: mieszkanie-2-pokojowe-srodmiescie-ul-lipinskiego-CID3-ID1doCkJ</strong>
               <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokojowe-srodmiescie-ul-lipinskiego-CID3-ID1doCkJ.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokojowe-srodmiescie-ul-lipinskiego-CID3-ID1doCkJ.html?search_reason=search%7Cpromoted ↗</a>
               <div class="meta">adres: Lipińskiego · cena: 2200 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wikana residence  wynajem nowoczesny apartament 2 pokoje klimatyzacja kraśnicka 2k ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">WIKANA RESIDENCE  wynajem nowoczesny apartament 2 pokoje klimatyzacja Kraśnicka 2K</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Kraśnicka 2K"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>WIKANA RESIDENCE  wynajem nowoczesny apartament 2 pokoje klimatyzacja Kraśnicka 2K</strong>
+              <a href="https://www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Kraśnicka 2K · cena: 3000 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt</strong>
+              <a href="https://www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wikana-residence-wynajem-nowoczesny-apartament-2-pokoje-klimatyzacja-krasnicka-2k-CID3-ID1dhsIt.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Kraśnicka 2K · cena: 3000 zł</div>
             </div>
           </div>
         </div>
@@ -1137,72 +1236,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="narutowicza, kawalerka, 24 m2 ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Narutowicza, kawalerka, 24 m2</div>
-        
-      </div>
-      
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Narutowicza"</span></div>
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Narutowicza, kawalerka, 24 m2</strong>
-              <a href="https://www.olx.pl/d/oferta/narutowicza-kawalerka-24-m2-CID3-ID1dOKsK.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/narutowicza-kawalerka-24-m2-CID3-ID1dOKsK.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Narutowicza · cena: 1700 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: narutowicza-kawalerka-24-m2-CID3-ID1dOKsK</strong>
-              <a href="https://www.olx.pl/d/oferta/narutowicza-kawalerka-24-m2-CID3-ID1dOKsK.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/narutowicza-kawalerka-24-m2-CID3-ID1dOKsK.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Narutowicza · cena: 1700 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
-    <div class="offer" data-category="duplicate" data-search="mieszkanie na lsm wolne od 24 grudnia ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Mieszkanie na LSM wolne od 24 grudnia</div>
-        
-      </div>
-      
-      
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Mieszkanie na LSM wolne od 24 grudnia</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-na-lsm-wolne-od-24-grudnia-CID3-ID1dJi0y.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-na-lsm-wolne-od-24-grudnia-CID3-ID1dJi0y.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed:  · cena: 2250 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: mieszkanie-na-lsm-wolne-od-24-grudnia-CID3-ID1dJi0y</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-na-lsm-wolne-od-24-grudnia-CID3-ID1dJi0y.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-na-lsm-wolne-od-24-grudnia-CID3-ID1dJi0y.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres:  · cena: 2250 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
     <div class="offer" data-category="duplicate" data-search="mieszkanie centrum, ul. narutowicza 27 ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
@@ -1230,6 +1263,39 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
               <strong>ID: mieszkanie-centrum-ul-narutowicza-27-CID3-ID1cCi70</strong>
               <a href="https://www.olx.pl/d/oferta/mieszkanie-centrum-ul-narutowicza-27-CID3-ID1cCi70.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-centrum-ul-narutowicza-27-CID3-ID1cCi70.html?search_reason=search%7Cpromoted ↗</a>
               <div class="meta">adres: Narutowicza 27 · cena: 2100 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie wojciechowska  square  w lublinie ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie Wojciechowska  Square  w lublinie</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Bohaterów Monte Cassino"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie Wojciechowska  Square  w lublinie</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-wojciechowska-square-w-lublinie-CID3-ID1dzXVt.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-wojciechowska-square-w-lublinie-CID3-ID1dzXVt.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Bohaterów Monte Cassino · cena: 2800 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-wojciechowska-square-w-lublinie-CID3-ID1dzXVt</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-wojciechowska-square-w-lublinie-CID3-ID1dzXVt.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-wojciechowska-square-w-lublinie-CID3-ID1dzXVt.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Bohaterów Monte Cassino · cena: 2800 zł</div>
             </div>
           </div>
         </div>
@@ -1401,39 +1467,6 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="mieszkanie do wynajęcia, lublin, sławinek, 3 pokoje ">
-      <div class="offer-header">
-        <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Mieszkanie do wynajęcia, Lublin, Sławinek, 3 pokoje</div>
-        
-      </div>
-      
-      
-      
-        <div class="duplicate-compare">
-          <div class="duplicate-compare-title">
-            🔗 Porównaj oferty
-            <span class="similarity-pill">100.0% podobne</span>
-          </div>
-          <div class="duplicate-compare-grid">
-            <div class="duplicate-side this">
-              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Mieszkanie do wynajęcia, Lublin, Sławinek, 3 pokoje</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-do-wynajecia-lublin-slawinek-3-pokoje-CID3-ID1dAcdU.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-do-wynajecia-lublin-slawinek-3-pokoje-CID3-ID1dAcdU.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed:  · cena: 2600 zł</div>
-            </div>
-            <div class="duplicate-arrow">≈</div>
-            <div class="duplicate-side original">
-              <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: mieszkanie-do-wynajecia-lublin-slawinek-3-pokoje-CID3-ID1dAcdU</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-do-wynajecia-lublin-slawinek-3-pokoje-CID3-ID1dAcdU.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-do-wynajecia-lublin-slawinek-3-pokoje-CID3-ID1dAcdU.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres:  · cena: 2600 zł</div>
-            </div>
-          </div>
-        </div>
-        
-    </div>
-    
     <div class="offer" data-category="duplicate" data-search="lublin mieszkanie wynajem lublin centrum ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
@@ -1533,14 +1566,14 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         
     </div>
     
-    <div class="offer" data-category="duplicate" data-search="mieszkanie 2 pokoje, 34 m², balkon, oddzielna kuchnia – czechów, ul. zakopiańska – bezpośrednio ">
+    <div class="offer" data-category="duplicate" data-search="ogłoszenie nieaktualne ">
       <div class="offer-header">
         <span class="badge duplicate">duplikat</span>
-        <div class="offer-title">Mieszkanie 2 pokoje, 34 m², balkon, oddzielna kuchnia – Czechów, ul. Zakopiańska – bezpośrednio</div>
+        <div class="offer-title">Ogłoszenie nieaktualne</div>
         
       </div>
       
-      <div class="offer-meta"><span class="parsed-addr">parsed: "Zakopiańska 1"</span></div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Zemborzyckej"</span></div>
       
         <div class="duplicate-compare">
           <div class="duplicate-compare-title">
@@ -1550,16 +1583,82 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <div class="duplicate-compare-grid">
             <div class="duplicate-side this">
               <div class="role-label">⚠️ Odrzucone (duplikat)</div>
-              <strong>Mieszkanie 2 pokoje, 34 m², balkon, oddzielna kuchnia – Czechów, ul. Zakopiańska – bezpośrednio</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokoje-34-m-balkon-oddzielna-kuchnia-czechow-ul-zakopianska-bezposrednio-CID3-ID1dPb1C.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokoje-34-m-balkon-oddzielna-kuchnia-czechow-ul-zakopianska-bezposrednio-CID3-ID1dPb1C.html?search_reason=search%7Corganic ↗</a>
-              <div class="meta">parsed: Zakopiańska 1 · cena: 1850 zł</div>
+              <strong>Ogłoszenie nieaktualne</strong>
+              <a href="https://www.olx.pl/d/oferta/ogloszenie-nieaktualne-CID3-ID1dwjkj.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/ogloszenie-nieaktualne-CID3-ID1dwjkj.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Zemborzyckej · cena: 2300 zł</div>
             </div>
             <div class="duplicate-arrow">≈</div>
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
-              <strong>ID: mieszkanie-2-pokoje-34-m-balkon-oddzielna-kuchnia-czechow-ul-zakopianska-bezposrednio-CID3-ID1dPb1C</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-2-pokoje-34-m-balkon-oddzielna-kuchnia-czechow-ul-zakopianska-bezposrednio-CID3-ID1dPb1C.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-2-pokoje-34-m-balkon-oddzielna-kuchnia-czechow-ul-zakopianska-bezposrednio-CID3-ID1dPb1C.html?search_reason=search%7Cpromoted ↗</a>
-              <div class="meta">adres: Zakopiańska 1 · cena: 1850 zł</div>
+              <strong>ID: ogloszenie-nieaktualne-CID3-ID1dwjkj</strong>
+              <a href="https://www.olx.pl/d/oferta/ogloszenie-nieaktualne-CID3-ID1dwjkj.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/ogloszenie-nieaktualne-CID3-ID1dwjkj.html?search_reason=search%7Cpromoted ↗</a>
+              <div class="meta">adres: Zemborzyckej · cena: 2300 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie/pokoje al.racławickie ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie/pokoje al.Racławickie</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Aleje Racławickie 44D"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie/pokoje al.Racławickie</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-pokoje-al-raclawickie-CID3-ID1dwniG.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-pokoje-al-raclawickie-CID3-ID1dwniG.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Aleje Racławickie 44D · cena: 1800 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-pokoje-al-raclawickie-CID3-ID1dwniG</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-pokoje-al-raclawickie-CID3-ID1dwniG.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-pokoje-al-raclawickie-CID3-ID1dwniG.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Aleje Racławickie 44D · cena: 1800 zł</div>
+            </div>
+          </div>
+        </div>
+        
+    </div>
+    
+    <div class="offer" data-category="duplicate" data-search="wynajmę mieszkanie ul. sowińskiego ">
+      <div class="offer-header">
+        <span class="badge duplicate">duplikat</span>
+        <div class="offer-title">Wynajmę mieszkanie ul. Sowińskiego</div>
+        
+      </div>
+      
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Sowińskiego"</span></div>
+      
+        <div class="duplicate-compare">
+          <div class="duplicate-compare-title">
+            🔗 Porównaj oferty
+            <span class="similarity-pill">100.0% podobne</span>
+          </div>
+          <div class="duplicate-compare-grid">
+            <div class="duplicate-side this">
+              <div class="role-label">⚠️ Odrzucone (duplikat)</div>
+              <strong>Wynajmę mieszkanie ul. Sowińskiego</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-ul-sowinskiego-CID3-ID1dHp6v.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-ul-sowinskiego-CID3-ID1dHp6v.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">parsed: Sowińskiego · cena: 1900 zł</div>
+            </div>
+            <div class="duplicate-arrow">≈</div>
+            <div class="duplicate-side original">
+              <div class="role-label">✅ Pozostawione na mapie</div>
+              <strong>ID: wynajme-mieszkanie-ul-sowinskiego-CID3-ID1dHp6v</strong>
+              <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-ul-sowinskiego-CID3-ID1dHp6v.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/wynajme-mieszkanie-ul-sowinskiego-CID3-ID1dHp6v.html?search_reason=search%7Corganic ↗</a>
+              <div class="meta">adres: Sowińskiego · cena: 1900 zł</div>
             </div>
           </div>
         </div>
@@ -1591,7 +1690,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
             <div class="duplicate-side original">
               <div class="role-label">✅ Pozostawione na mapie</div>
               <strong>ID: mieszkanie-na-wynajem-m-lublin-czuby-ul-szafirowa-45m2-klimatyzacja-garaz-CID3-ID1dDh5d</strong>
-              <a href="https://www.olx.pl/d/oferta/mieszkanie-na-wynajem-m-lublin-czuby-ul-szafirowa-45m2-klimatyzacja-garaz-CID3-ID1dDh5d.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-na-wynajem-m-lublin-czuby-ul-szafirowa-45m2-klimatyzacja-garaz-CID3-ID1dDh5d.html?search_reason=search%7Corganic ↗</a>
+              <a href="https://www.olx.pl/d/oferta/mieszkanie-na-wynajem-m-lublin-czuby-ul-szafirowa-45m2-klimatyzacja-garaz-CID3-ID1dDh5d.html?search_reason=search%7Cpromoted" target="_blank" rel="noopener" class="url">www.olx.pl/d/oferta/mieszkanie-na-wynajem-m-lublin-czuby-ul-szafirowa-45m2-klimatyzacja-garaz-CID3-ID1dDh5d.html?search_reason=search%7Cpromoted ↗</a>
               <div class="meta">adres: Szafirowa · cena: 2500 zł</div>
             </div>
           </div>
@@ -1859,6 +1958,29 @@ Kuchnia w pełni wyposażona w meble oraz s</div>
       
     </div>
     
+    <div class="offer" data-category="no_address" data-search="mieszkanie do wynajecia 2 pokoje lsm cid3 id1dayhc mieszkanie do wynajęcia 2 pokoje lsm mieszkanie do wynajęcia 2 pokoje lsm lublin do wynajęcia umeblowane mieszkanie o powierzchni 40 m², położone na drugim piętrze bloku z windą. składa się z dwóch pokoi. w obu pokojach znajduje się łóżko, biurko oraz przestronna szafa. 
+
+wnętrza są dobrze doświetlone, a duże okna w salonie wychodzą na zieleń. 
+
+mieszkanie jest w pełni wyposażone, tv, internet, pralka samsung, airfry. internet w cenie. 
+
+czynsz najmu wynosi 1900 zł, a dodatkowy czynsz 700 zł. ra">
+      <div class="offer-header">
+        <span class="badge no_address">bez adresu</span>
+        <div class="offer-title">mieszkanie do wynajecia 2 pokoje lsm CID3 ID1dAyHc</div>
+        <a href="https://www.olx.pl/d/oferta/mieszkanie-do-wynajecia-2-pokoje-lsm-CID3-ID1dAyHc.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="offer-link">→ OLX</a>
+      </div>
+      <div class="offer-desc" onclick="this.classList.toggle('expanded')">Mieszkanie do wynajęcia 2 pokoje LSM Mieszkanie do wynajęcia 2 pokoje LSM Lublin Do wynajęcia umeblowane mieszkanie o powierzchni 40 m², położone na drugim piętrze bloku z windą. Składa się z dwóch pokoi. W obu pokojach znajduje się łóżko, biurko oraz przestronna szafa. 
+
+Wnętrza są dobrze doświetlone, a duże okna w salonie wychodzą na zieleń. 
+
+Mieszkanie jest w pełni wyposażone, TV, internet, pralka Samsung, AirFry. Internet w cenie. 
+
+Czynsz najmu wynosi 1900 zł, a dodatkowy czynsz 700 zł. Ra</div>
+      
+      
+    </div>
+    
     <div class="offer" data-category="no_address" data-search="do wynajecia komfortowe 2 pokojowe mieszkanie lsm lublin cid3 id1dbfkk do wynajecia komfortowe, 2 - pokojowe mieszkanie - lsm lublin do wynajecia komfortowe, 2 - pokojowe mieszkanie - lsm lublin lublin witam!
 
 oferuję do wynajęcia przytulne, dwupokojowe mieszkanie po remoncie, położone w atrakcyjnej i spokojnej dzielnicy lsm w lublinie.
@@ -2023,47 +2145,6 @@ Bardzo dobra lokalizacja – w pobliżu E.Leclerc, MediaMarkt oraz przystanki ko
 Około 20 minut spacerem do UMCS, KUL oraz Politechniki Lubelskiej.
 
 Mieszkanie idealne dla studentów oraz osób pracujących, ceniących </div>
-      
-      
-    </div>
-    
-    <div class="offer" data-category="no_address" data-search="wynajme mieszkanie na czechowie poludniowym blisko centrum lublina cid3 id1dk6xy wynajmę mieszkanie na czechowie południowym, blisko centrum lublina wynajmę mieszkanie na czechowie południowym, blisko centrum lublina lublin przestronne i słoneczne mieszkanie do wynajęcia na czechowie południowym w lublinie. lokal znajduje się na 9. piętrze w spokojnym i zadbanym bloku, blisko centrum miasta.
-
-mieszkanie składa się z:
-
-2 pokoi
-kuchni
-łazienki
-oddzielnego wc
-
-wyposażenie:
-
-mieszkanie w pełni umeblowane
-nowa pralka
-nowa lodówko-zamrażarka
-centralne ogrzewanie
-piwnica do dyspozy">
-      <div class="offer-header">
-        <span class="badge no_address">bez adresu</span>
-        <div class="offer-title">wynajme mieszkanie na czechowie poludniowym blisko centrum lublina CID3 ID1dK6XY</div>
-        <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-na-czechowie-poludniowym-blisko-centrum-lublina-CID3-ID1dK6XY.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="offer-link">→ OLX</a>
-      </div>
-      <div class="offer-desc" onclick="this.classList.toggle('expanded')">Wynajmę mieszkanie na Czechowie Południowym, blisko centrum Lublina Wynajmę mieszkanie na Czechowie Południowym, blisko centrum Lublina Lublin Przestronne i słoneczne mieszkanie do wynajęcia na Czechowie Południowym w Lublinie. Lokal znajduje się na 9. piętrze w spokojnym i zadbanym bloku, blisko centrum miasta.
-
-Mieszkanie składa się z:
-
-2 pokoi
-Kuchni
-Łazienki
-Oddzielnego WC
-
-Wyposażenie:
-
-Mieszkanie w pełni umeblowane
-Nowa pralka
-Nowa lodówko-zamrażarka
-Centralne ogrzewanie
-Piwnica do dyspozy</div>
       
       
     </div>
@@ -2282,6 +2363,29 @@ Wolne od teraz.
       </div>
       <div class="offer-desc" onclick="this.classList.toggle('expanded')">Mieszkanie  55m2  CZYNSZ WLICZONY Mieszkanie  55m2  CZYNSZ WLICZONY Lublin Pokoje wyposazone w meble, kompletna kuchnia, lazienka, odkurzacz centralny</div>
       <div class="offer-meta"><span class="parsed-addr">parsed: "WLICZONY"</span></div>
+      
+    </div>
+    
+    <div class="offer" data-category="not_a_street" data-search="wynajme mieszkanie 48m2 na osiedlu botanik cid3 id1dtymc wynajmę mieszkanie 48m2 na osiedlu botanik wynajmę mieszkanie 48m2 na osiedlu botanik lublin wynajmę piękne mieszkanie 48m2 na osiedlu botanik ( sławin).w skład mieszkania wchodzą: 
+przestronny salon z aneksem kuchennym( płyta indukcyjna,mikrofala,piekarnik,lodówka, zmywarka,kanapa,stół,krzesła)
+przytulna sypialnia( łóżko z materacem,szafą,komoda,biurko)
+łazienka( kabina prysznicowa,pralka)
+korytarz( szafą,komoda)
+
+mieszkanie na 1 piętrze. niski czynsz- 395zł.duży parking za szlabanem.duży balko">
+      <div class="offer-header">
+        <span class="badge not_a_street">nie ulica</span>
+        <div class="offer-title">wynajme mieszkanie 48m2 na osiedlu botanik CID3 ID1dTYMc</div>
+        <a href="https://www.olx.pl/d/oferta/wynajme-mieszkanie-48m2-na-osiedlu-botanik-CID3-ID1dTYMc.html?search_reason=search%7Corganic" target="_blank" rel="noopener" class="offer-link">→ OLX</a>
+      </div>
+      <div class="offer-desc" onclick="this.classList.toggle('expanded')">Wynajmę mieszkanie 48m2 na osiedlu Botanik Wynajmę mieszkanie 48m2 na osiedlu Botanik Lublin Wynajmę piękne mieszkanie 48m2 na osiedlu Botanik ( Sławin).W skład mieszkania wchodzą: 
+Przestronny salon z aneksem kuchennym( płyta indukcyjna,mikrofala,piekarnik,lodówka, zmywarka,kanapa,stół,krzesła)
+Przytulna sypialnia( łóżko z materacem,szafą,komoda,biurko)
+Łazienka( kabina prysznicowa,pralka)
+Korytarz( szafą,komoda)
+
+Mieszkanie na 1 piętrze. Niski czynsz- 395zł.Duży parking za szlabanem.Duży balko</div>
+      <div class="offer-meta"><span class="parsed-addr">parsed: "Osiedle Botanik"</span></div>
       
     </div>
     
